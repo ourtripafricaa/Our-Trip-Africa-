@@ -685,20 +685,30 @@ export const HomeView: React.FC<HomeViewProps> = ({
               </ul>
             </div>
           </div>
-          <div className="my-5 flex justify-center" aria-label="Tourist Friendly discount badge">
-            <a href="https://tourist.com/p/64294?s=website" target="_blank" rel="noopener">
+          <a href="https://www.tripadvisor.co.uk/Attraction_Review-g297913-d34728923-Reviews-Our_Trip_Africa-Arusha_Arusha_Region.html" target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center justify-center gap-2 rounded-xl bg-[#00AA6C] px-7 py-3.5 text-sm font-extrabold text-white shadow-md transition hover:bg-[#008f5b]">
+            <Star size={17} fill="currentColor" /> View Us on TripAdvisor <ArrowRight size={17} />
+          </a>
+          <p className="mt-3 text-xs text-slate-500">Opens our TripAdvisor profile in a new tab.</p>
+        </div>
+      </section>
+
+      {/* Independent Tourist.com partner badge */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="relative overflow-hidden rounded-3xl border border-[#C99A2E]/50 bg-white p-7 sm:p-9 text-center shadow-lg">
+          <span className="inline-block text-xs font-bold uppercase tracking-[0.18em] text-[#0e5638]">Travel benefits</span>
+          <h2 className="mt-2 font-serif text-2xl sm:text-3xl font-bold text-[#0e3022]">Tourist Friendly Benefits</h2>
+          <p className="mx-auto mt-3 max-w-2xl text-sm sm:text-base leading-7 text-slate-600">Discover exclusive travel benefits and discounts with Tourist.com.</p>
+          <div className="mt-5 flex justify-center" aria-label="Tourist Friendly discount badge">
+            <a href="https://tourist.com/p/64294?s=website" target="_blank" rel="noopener noreferrer">
               <img
                 src="https://badge.tourist.com/badge/64294.svg?variant=featured&theme=light&msg=discount&lang=en&v=2"
                 height="60"
                 alt="Tourist Friendly – up to 20% off with Tourist Card"
                 style={{ border: 0, height: 60, width: 'auto', maxWidth: 'none' }}
+                loading="lazy"
               />
             </a>
           </div>
-          <a href="https://www.tripadvisor.co.uk/Attraction_Review-g297913-d34728923-Reviews-Our_Trip_Africa-Arusha_Arusha_Region.html" target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center justify-center gap-2 rounded-xl bg-[#00AA6C] px-7 py-3.5 text-sm font-extrabold text-white shadow-md transition hover:bg-[#008f5b]">
-            <Star size={17} fill="currentColor" /> View Us on TripAdvisor <ArrowRight size={17} />
-          </a>
-          <p className="mt-3 text-xs text-slate-500">Opens our TripAdvisor profile in a new tab.</p>
         </div>
       </section>
 
