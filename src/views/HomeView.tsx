@@ -685,6 +685,16 @@ export const HomeView: React.FC<HomeViewProps> = ({
               </ul>
             </div>
           </div>
+          <div className="my-5 flex justify-center" aria-label="Tourist Friendly discount badge">
+            <a href="https://tourist.com/p/64294?s=website" target="_blank" rel="noopener">
+              <img
+                src="https://badge.tourist.com/badge/64294.svg?variant=featured&theme=light&msg=discount&lang=en&v=2"
+                height="60"
+                alt="Tourist Friendly – up to 20% off with Tourist Card"
+                style={{ border: 0, height: 60, width: 'auto', maxWidth: 'none' }}
+              />
+            </a>
+          </div>
           <a href="https://www.tripadvisor.co.uk/Attraction_Review-g297913-d34728923-Reviews-Our_Trip_Africa-Arusha_Arusha_Region.html" target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center justify-center gap-2 rounded-xl bg-[#00AA6C] px-7 py-3.5 text-sm font-extrabold text-white shadow-md transition hover:bg-[#008f5b]">
             <Star size={17} fill="currentColor" /> View Us on TripAdvisor <ArrowRight size={17} />
           </a>
