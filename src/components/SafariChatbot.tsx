@@ -119,7 +119,7 @@ export const SafariChatbot: React.FC = () => {
   return (
     <>
       {/* Floating Launcher Trigger Badge */}
-      <div className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 flex items-center">
+      <div className="fixed bottom-32 right-4 sm:bottom-36 sm:right-6 z-[60] flex items-center">
         {!isOpen && (
           <button
             onClick={() => setIsOpen(true)}
