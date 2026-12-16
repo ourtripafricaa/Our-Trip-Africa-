@@ -122,11 +122,11 @@ export const HomeView: React.FC<HomeViewProps> = ({
       document.body.appendChild(script);
     }
 
-    // Keep the Tourist.com floating offer above the AI Assistant launcher.
+    // Keep the Tourist.com floating offer below the AI Assistant launcher with clear separation.
     const liftTouristOffer = () => {
       document.querySelectorAll<HTMLIFrameElement>('iframe[src*="tourist.com"]').forEach((frame) => {
         frame.style.setProperty('position', 'fixed', 'important');
-        frame.style.setProperty('bottom', '6rem', 'important');
+        frame.style.setProperty('bottom', '1rem', 'important');
         frame.style.setProperty('right', '1rem', 'important');
         frame.style.setProperty('z-index', '45', 'important');
       });
