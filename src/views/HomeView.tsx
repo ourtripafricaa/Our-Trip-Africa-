@@ -114,12 +114,28 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
   useEffect(() => {
     // Load the Tourist.com offers widget once for the whole website.
-    if (document.querySelector('script[data-tourist-offers="64294"]')) return;
-    const script = document.createElement('script');
-    script.async = true;
-    script.src = 'https://badge.tourist.com/w/offers.js?id=64294';
-    script.dataset.touristOffers = '64294';
-    document.body.appendChild(script);
+    if (!document.querySelector('script[data-tourist-offers="64294"]')) {
+      const script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://badge.tourist.com/w/offers.js?id=64294';
+      script.dataset.touristOffers = '64294';
+      document.body.appendChild(script);
+    }
+
+    // Keep the Tourist.com floating offer above the AI Assistant launcher.
+    const liftTouristOffer = () => {
+      document.querySelectorAll<HTMLIFrameElement>('iframe[src*="tourist.com"]').forEach((frame) => {
+        frame.style.setProperty('position', 'fixed', 'important');
+        frame.style.setProperty('bottom', '6rem', 'important');
+        frame.style.setProperty('right', '1rem', 'important');
+        frame.style.setProperty('z-index', '45', 'important');
+      });
+    };
+
+    liftTouristOffer();
+    const observer = new MutationObserver(liftTouristOffer);
+    observer.observe(document.body, { childList: true, subtree: true });
+    return () => observer.disconnect();
   }, []);
 
   useEffect(() => {
